@@ -8,20 +8,10 @@
 
 ## Знімки гри
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="docs/screens/first-trip.webp" alt="Перший рейс: купець пояснює, рука показує на кнопку"><br><sub><b>Перший рейс</b><br>Купець показує, що робити</sub></td>
-<td width="25%" align="center"><img src="docs/screens/map.webp" alt="Карта Середземного моря з назвами міст і країн, прапорами й зіркою біля міста завдання"><br><sub><b>Карта</b><br>Рухай, наближай, обирай місто</sub></td>
-<td width="25%" align="center"><img src="docs/screens/trip.webp" alt="Картка рейсу до Барселони: дні, їжа, ціна дороги, що продати й що купити"><br><sub><b>Картка рейсу</b><br>Витрати й ціни видно одразу</sub></td>
-<td width="25%" align="center"><img src="docs/screens/market.webp" alt="Ринок у Неаполі: товари, ціни та більший корабель"><br><sub><b>Ринок</b><br>Де дешево, а де дорого</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/task.webp" alt="Завдання: відвезти мед в Афіни за 26 монет"><br><sub><b>Завдання</b><br>Відвези товар і отримай нагороду</sub></td>
-<td align="center"><img src="docs/screens/pirates.webp" alt="Піратський корабель у сітці та три види снарядів"><br><sub><b>Пірати</b><br>Ядра, ланцюг або сітка</sub></td>
-<td align="center"><img src="docs/screens/flag.webp" alt="Картка: Чилі на карті та чотири прапори на вибір"><br><sub><b>Прапори</b><br>Знайди прапор країни</sub></td>
-<td align="center"><img src="docs/screens/done.webp" alt="Кінець уроку й кнопка, щоб узяти ще нові прапори"><br><sub><b>На сьогодні все</b><br>Відпочинь або вчи далі</sub></td>
-</tr>
-</table>
+<picture>
+<source media="(max-width: 640px)" srcset="docs/screens-uk-phone.webp">
+<img src="docs/screens-uk.webp" alt="Вісім екранів гри: перший рейс із підказками, карта, картка рейсу, ринок, завдання, пірати, картка з прапором і кінець уроку" width="100%">
+</picture>
 
 ## Чого вчить гра
 

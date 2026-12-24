@@ -8,20 +8,10 @@
 
 ## Screenshots
 
-<table>
-<tr>
-<td width="25%" align="center"><img src="docs/screens/first-trip.webp" alt="The first trip: a merchant explains and a hand points at the button"><br><sub><b>First trip</b><br>A merchant shows what to do</sub></td>
-<td width="25%" align="center"><img src="docs/screens/map.webp" alt="Map of the Mediterranean with city and country names, flags and a starred city"><br><sub><b>Map</b><br>Drag, zoom, tap a city</sub></td>
-<td width="25%" align="center"><img src="docs/screens/trip.webp" alt="Trip card for Barcelona: days, food, cost, what sells there and what to buy"><br><sub><b>Trip card</b><br>Costs and prices up front</sub></td>
-<td width="25%" align="center"><img src="docs/screens/market.webp" alt="Market in Naples with goods, prices and a bigger ship"><br><sub><b>Market</b><br>Cheap or dear at a glance</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/screens/task.webp" alt="Task: take honey to Athens for a reward of 26 coins"><br><sub><b>Tasks</b><br>Deliver goods for a reward</sub></td>
-<td align="center"><img src="docs/screens/pirates.webp" alt="Pirate ship caught in a net, with three kinds of shot to choose from"><br><sub><b>Pirates</b><br>Cannonballs, chains or a net</sub></td>
-<td align="center"><img src="docs/screens/flag.webp" alt="Flag card: Chile highlighted on the map and four flags to choose from"><br><sub><b>Flag cards</b><br>Find the country's flag</sub></td>
-<td align="center"><img src="docs/screens/done.webp" alt="End of the daily lesson with the option to take more new flags"><br><sub><b>Done for today</b><br>Stop, or take more flags</sub></td>
-</tr>
-</table>
+<picture>
+<source media="(max-width: 640px)" srcset="docs/screens-en-phone.webp">
+<img src="docs/screens-en.webp" alt="Eight screens of the game: the guided first trip, the map, the trip card, the market, a task, a pirate fight, a flag card and the end of the daily lesson" width="100%">
+</picture>
 
 ## What a child learns
 
@@ -59,7 +49,7 @@ cd rumb
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Opening `index.html` as a file will not work, because the flags and country maps are loaded separately.
+Then open http://localhost:8000. Opening `index.html` directly as a file does not work properly, because the flags and country maps are loaded separately.
 
 ## Files
 
