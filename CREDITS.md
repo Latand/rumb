@@ -1,13 +1,16 @@
-# Джерела й ліцензії
+# Credits and changes · Джерела та зміни
 
-| Що | Звідки | Умови |
-| --- | --- | --- |
-| Береги й кордони | [Natural Earth](https://www.naturalearthdata.com/), через [world-atlas](https://github.com/topojson/world-atlas) 2.0.2 | суспільне надбання; пакет world-atlas: ISC, `licenses/world-atlas-ISC.txt` |
-| Прапори | [country-flags](https://github.com/hampusborgos/country-flags) 1.2.10 | суспільне надбання |
-| Частина прапорів | [flag-icons](https://github.com/lipis/flag-icons) 7.9.0 | MIT, `licenses/flag-icons-MIT.txt` |
-| Шрифт Rubik | [Google Fonts](https://fonts.google.com/specimen/Rubik) | SIL OFL 1.1, `licenses/Rubik-OFL.txt` |
-| Шрифт Unbounded | [Google Fonts](https://fonts.google.com/specimen/Unbounded) | SIL OFL 1.1, `licenses/Unbounded-OFL.txt` |
+Sources and terms are listed in [README.md](README.md#credits), licence texts are in [`licenses/`](licenses).
+Джерела й умови перелічено в [README.uk.md](README.uk.md#джерела), тексти ліцензій лежать у [`licenses/`](licenses).
 
-Дані змінено: карти спрощено, кордони показано так, як їх визнає більшість країн світу (Крим є частиною України), окремі прапори оновлено до чинного вигляду, прапори й шрифти зменшено для швидкого завантаження.
+**English**
 
-Кораблі, товари, міста, люди та решта малюнків намальовані для цієї гри.
+- Maps (Natural Earth, world-atlas 2.0.2): simplified and recoloured. Borders follow what most countries of the world recognise: Crimea is part of Ukraine, Cyprus is shown as one state, and disputed lines are dashed.
+- Flags (country-flags 1.2.10, flag-icons 7.9.0): compressed, and a few updated to the current design.
+- Fonts (Rubik, Unbounded): reduced to the characters used in the game and converted to WOFF2.
+
+**Українська**
+
+- Карти (Natural Earth, world-atlas 2.0.2) спрощено й перефарбовано. Кордони показано так, як їх визнає більшість країн світу: Крим є частиною України, Кіпр показано однією державою, спірні лінії позначено пунктиром.
+- Прапори (country-flags 1.2.10, flag-icons 7.9.0) стиснуто, кілька оновлено до чинного вигляду.
+- У шрифтах Rubik і Unbounded лишено тільки потрібні грі знаки, формат змінено на WOFF2.
