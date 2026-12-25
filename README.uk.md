@@ -8,10 +8,12 @@
 
 ## Знімки гри
 
-<picture>
-<source media="(max-width: 640px)" srcset="docs/screens-uk-phone.webp">
-<img src="docs/screens-uk.webp" alt="Вісім екранів гри: перший рейс із підказками, карта, картка рейсу, ринок, завдання, пірати, картка з прапором і кінець уроку" width="100%">
-</picture>
+<p align="center">
+<img src="docs/screens-uk-1.webp" alt="Перший рейс, де купець підказує, що робити, і карта" width="400">
+<img src="docs/screens-uk-2.webp" alt="Картка рейсу до Барселони та ринок у Неаполі" width="400">
+<img src="docs/screens-uk-3.webp" alt="Завдання відвезти товар і бій із піратами" width="400">
+<img src="docs/screens-uk-4.webp" alt="Картка з прапором Чилі й кінець уроку" width="400">
+</p>
 
 ## Чого вчить гра
 

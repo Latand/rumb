@@ -8,10 +8,12 @@
 
 ## Screenshots
 
-<picture>
-<source media="(max-width: 640px)" srcset="docs/screens-en-phone.webp">
-<img src="docs/screens-en.webp" alt="Eight screens of the game: the guided first trip, the map, the trip card, the market, a task, a pirate fight, a flag card and the end of the daily lesson" width="100%">
-</picture>
+<p align="center">
+<img src="docs/screens-en-1.webp" alt="The first trip, where a merchant explains what to do, and the map" width="400">
+<img src="docs/screens-en-2.webp" alt="The trip card for Barcelona and the market in Naples" width="400">
+<img src="docs/screens-en-3.webp" alt="A delivery task and a pirate fight" width="400">
+<img src="docs/screens-en-4.webp" alt="A flag card for Chile and the end of the daily lesson" width="400">
+</p>
 
 ## What a child learns
 
