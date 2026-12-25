@@ -60,6 +60,7 @@ Then open http://localhost:8000. Opening `index.html` directly as a file does no
 | `maps/` | Country maps for the flag cards |
 | `fonts/` | Rubik and Unbounded, reduced to the letters the game needs |
 | `docs/` | Pictures for this page |
+| `LICENSE` | MIT licence for the game's own code |
 | `licenses/` | Licence texts of third-party material |
 
 ## Credits
@@ -73,3 +74,9 @@ Then open http://localhost:8000. Opening `index.html` directly as a file does no
 | Unbounded typeface | [Google Fonts](https://fonts.google.com/specimen/Unbounded) | [SIL OFL 1.1](licenses/Unbounded-OFL.txt) |
 
 The ships, goods, cities and people were drawn for this game. What was changed in the third-party data is described in [CREDITS.md](CREDITS.md).
+
+## Licence
+
+The game's own code, including the drawings in it, is under the [MIT licence](LICENSE).
+
+The map data, flags and fonts are not covered by it. They keep their own terms, listed in [Credits](#credits).

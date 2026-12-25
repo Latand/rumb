@@ -1,5 +1,8 @@
 # Credits and changes · Джерела та зміни
 
+The [MIT licence](LICENSE) covers the game's own code. The material below keeps its own terms.
+Ліцензія [MIT](LICENSE) стосується коду гри. Матеріали нижче мають власні умови.
+
 Sources and terms are listed in [README.md](README.md#credits), licence texts are in [`licenses/`](licenses).
 Джерела й умови перелічено в [README.uk.md](README.uk.md#джерела), тексти ліцензій лежать у [`licenses/`](licenses).
 
